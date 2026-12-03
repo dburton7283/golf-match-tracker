@@ -1,4 +1,4 @@
-Golf Match Tracker Mobile v2.2
+Golf Match Tracker Mobile v2.2.1
 
 Upload ALL files in this folder to a HTTPS static website, such as GitHub Pages. Do not open index.html directly as a local file for installation: service workers require HTTPS (or localhost).
 
@@ -9,4 +9,4 @@ Open the site once with internet access to cache files; then test airplane mode.
 
 IMPORTANT: Data is local to each device/browser. Do not clear app storage or uninstall if you want to retain rounds. Existing desktop history does not transfer automatically.
 
-Repeated nines use agreed handicaps or entered nine-hole ratings. Private match stroke indexes alternate by difficulty. Nine-only uses first wager only.
+Repeated nines use entered nine-hole ratings when available, otherwise estimate using full-course rating and slope. Manual overrides are optional. For dedicated nine-hole courses enter nine-hole rating, slope and yardage. Private match stroke indexes alternate by difficulty. Nine-only uses first wager only.
