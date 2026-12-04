@@ -1,4 +1,4 @@
-Golf Match Tracker Mobile v2.2.4
+Golf Match Tracker Mobile v2.2.5
 
 Upload ALL files in this folder to a HTTPS static website, such as GitHub Pages. Do not open index.html directly as a local file for installation: service workers require HTTPS (or localhost).
 
@@ -16,3 +16,5 @@ Full Scorecard: explicit plus/minus controls start from par; edits update totals
 Both score entry views: first press of either plus or minus on a blank score sets par; subsequent presses adjust by one.
 
 In-app dialogs replace browser prompts. Leaderboard shows gross segment wins/losses; beer money is the sum of positive net balances.
+
+Icon maintenance update: new icon URLs and cache version; scoring and local storage keys unchanged. Installed launcher icons may still require browser-managed refresh.
