@@ -1,3 +1,3 @@
-Golf Match Tracker v2.2.7 Stage 2
-Upload all nine files. Existing storage key and icons retained.
-Group Sharing: native QR camera scanning where BarcodeDetector is supported; paste decoded text or import exported JSON as offline alternatives. Imported groups are separate from local scores, validated against date/course/configuration/wagers, and included in full backups. Combined matches and leaderboard are deferred. New/clear round removes imported groups. Test with PC and Samsung before real play. Camera support and real-device offline behavior are not yet verified.
+Golf Match Tracker v2.2.7 Stage 3A
+Upload all nine files to the existing GitHub repository root. Keep existing storage key and icons. Back up both devices before updating. Refresh after deployment; reopen if old footer remains.
+Stage 3A: read-only combined gross scorecard under Group Sharing, group labels, prominent individual scorecards, revised tab order, import dialog titles and specific mismatch messages. Strict JSON validation retained. Cross-group matches and payouts deferred to Stage 3B; consolidated history deferred to Stage 3C. Native QR scanner unchanged.
