@@ -1,4 +1,5 @@
-Golf Match Tracker v2.2.7 Stage 3B Revision 2
-Back up both devices before updating. Upload all nine files to the existing GitHub repository root, replacing matching files. Keep the existing storage key and icons. Refresh after deployment; reopen if old footer remains.
-Revision 2: beer pot sums absolute net results of unique matches, not positive cumulative golfer balances. Completed segments only; provisional pot may change. Main Matches and Leaderboard show consolidated results when groups are imported. Scorecard includes a read-only combined view; Group Sharing handles exchange and opponent selection. Consolidated history remains deferred; native QR scanner unchanged.
-Automated calculation and JavaScript syntax checks passed. Device acceptance testing remains required.
+Golf Match Tracker v2.2.8 — User Interface Improvements
+Back up both devices before updating. Upload all nine files to the existing GitHub repository root, replacing matching files. Refresh after deployment; reopen if old footer remains.
+Simplified Group Sharing, collapsible cross-group selection, match count summary, conditional camera stop button, compact imported group controls, duplicate-only G1/G2 labels, PC-style combined match tables and compact leaderboard.
+Existing scoring calculation, storage key, backup schema and QR format retained. Duplicate names within a single group also receive a player-number suffix. Group labels follow current import order.
+JavaScript syntax checks passed; device acceptance testing required. Native QR decoding and consolidated history unchanged.
